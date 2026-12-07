@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10251e">
+  <title>MELEFISENT STUDIO | GIRIPURA ARTZ</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#cover">MELEFISENT <span>STUDIO</span></a>
+    <a class="admin-link" href="admin.html" aria-label="Owner access">Owner access</a>
+  </header>
+  <main class="book-shell">
+    <div class="book-toolbar">
+      <span class="eyebrow">A CREATIVE PORTFOLIO</span>
+      <div class="page-controls">
+        <button id="prev" class="round-btn" aria-label="Previous page">←</button>
+        <span id="page-count">01 / 04</span>
+        <button id="next" class="round-btn" aria-label="Next page">→</button>
+      </div>
+    </div>
+    <section class="magazine" id="magazine" aria-live="polite">
+      <article class="page cover active" data-page="0" id="cover">
+        <div class="cover-orbit orbit-one"></div><div class="cover-orbit orbit-two"></div>
+        <div class="cover-content">
+          <p class="eyebrow">INDEPENDENT CREATIVE DESIGN STUDIO</p>
+          <h1>MELEFISENT<br><i>STUDIO</i></h1>
+          <div class="gold-line"></div>
+          <p class="brand-sub">GIRIPURA ARTZ</p>
+          <p class="slogan">Your Imaginations,<br>Our Creations <span>💚</span></p>
+          <span class="cover-index">CREATIVE PORTFOLIO · 2026</span>
+        </div>
+      </article>
+      <article class="page about" data-page="1">
+        <div class="page-kicker">01 / THE CREATIVE BEHIND THE WORK</div>
+        <div class="page-grid">
+          <div>
+            <p class="eyebrow">A LITTLE INTRODUCTION</p>
+            <h2 id="about-title">Ideas shaped<br><i>with purpose.</i></h2>
+            <div class="gold-line"></div>
+            <p id="about-text">Welcome to Giripura artz. This is a space where thoughtful ideas become meaningful visual creations. Add your own story, experience and creative journey from the owner dashboard.</p>
+          </div>
+          <div class="portrait-frame"><div class="portrait-placeholder">YOUR<br>STORY<br>STARTS HERE</div></div>
+        </div>
+        <span class="folio">02</span>
+      </article>
+      <article class="page contents" data-page="2">
+        <div class="page-kicker">02 / EXPLORE THE STUDIO</div>
+        <p class="eyebrow">TURN THE PAGE. FIND YOUR INSPIRATION.</p>
+        <h2>Table of <i>contents.</i></h2>
+        <nav class="contents-list">
+          <button data-jump="1"><span>01</span> About the creator <b>↗</b></button>
+          <button data-jump="3"><span>02</span> Selected works <b>↗</b></button>
+          <button data-jump="3"><span>03</span> Services & capabilities <b>↗</b></button>
+          <button data-jump="3"><span>04</span> Get in touch <b>↗</b></button>
+        </nav>
+        <span class="folio">03</span>
+      </article>
+      <article class="page works" data-page="3">
+        <div class="page-kicker">03 / SELECTED WORK & CONTACT</div>
+        <div class="works-heading"><div><p class="eyebrow">THE PORTFOLIO</p><h2>Made to <i>be seen.</i></h2></div><p>Selected creative work<br>by Giripura artz</p></div>
+        <div id="portfolio-grid" class="portfolio-grid">
+          <div class="work-placeholder">YOUR DESIGN<br>WILL APPEAR HERE</div>
+          <div class="work-placeholder">ADD WORKS<br>FROM ADMIN</div>
+          <div class="work-placeholder">YOUR STYLE<br>YOUR STORY</div>
+        </div>
+        <div class="contact-strip"><span>LET'S CREATE SOMETHING MEANINGFUL</span><a id="contact-link" href="mailto:hello@example.com">CONTACT THE STUDIO ↗</a></div>
+        <span class="folio">04</span>
+      </article>
+    </section>
+    <p class="hint">Use the arrows or swipe to turn the pages</p>
+  </main>
+  <footer>© <span id="year"></span> MELEFISENT STUDIO · GIRIPURA ARTZ</footer>
+  <script src="app.js"></script>
+</body></html>
